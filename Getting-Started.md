@@ -50,6 +50,7 @@ ARH is created to simplify request as much as possible, leaving the complexity a
 
 Here is an example of that, I create a MockAPI using https://mockapi.io
 
+```CSharp
 namespace ArhExamples
 {
     class Program
@@ -174,3 +175,4 @@ namespace ArhExamples
         public string CreatedAt { get; set; }
     }
 }
+```
